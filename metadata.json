@@ -1,0 +1,7 @@
+{
+  "name": "ANJOS SEM FRONTEIRAS GSIA",
+  "description": "Ponto de encontro virtual para reportar e encontrar pessoas, animais e objetos perdidos com foco em segurança e geolocalização.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
